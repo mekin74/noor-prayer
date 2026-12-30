@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download code
         run: |
-          curl -L "https://muse.ai/files/1571195226077246/2396086137882997/gyc7r1pcso0k9ahi5g4mv6n3/buna-prayer-android-v5.zip" -o code.zip
+          curl -L "https://muse.ai/files/1571195226077246/1406449274835868/m92yhqn6u6laulsqztdx3b7z/buna-prayer-android-v6.zip" -o code.zip
           unzip -o code.zip
           cp -r buna-prayer-android/. .
       - uses: actions/setup-java@v4
